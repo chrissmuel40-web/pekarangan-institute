@@ -1,0 +1,18 @@
+[
+  {
+    "id": 4,
+    "nama": "Holidi",
+    "peran": "Pendiri",
+    "urut": 0,
+    "foto": "a7da709b265cfb779672acff.jpg",
+    "bio": "Pendiri Pekarangan Institute adalah seorang sociopreneur dan pegiat pendidikan asal Bondowoso yang berfokus pada pemberdayaan masyarakat dan anak-anak di pelosok desa. Ia menggagas gerakan kemandirian pendidikan dan sosial yang mengalokasikan 80% keuntungan usahanya untuk mendukung program belajar gratis dan santunan bagi mereka yang membutuhkan."
+  },
+  {
+    "id": 5,
+    "nama": "Mahasiswa Politeknik Negeri jember",
+    "peran": "Pendamping",
+    "urut": 0,
+    "foto": "bcf5b8e6bd768197d0040cb1.jpg",
+    "bio": "Tim mahasiswa yang mendampingi pengelolaan website serta perancangan analisis dan strategi pemasaran digital untuk mendukung kemandirian program sosial Pekarangan Institute."
+  }
+]

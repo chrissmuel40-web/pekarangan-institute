@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "kode": "PK-SEED-01",
+    "tanggal": "2026-11-18",
+    "pembeli": "S*** W***",
+    "produk": "Anyaman serat alami",
+    "jumlah": 1,
+    "total": 85000,
+    "status": "Selesai"
+  },
+  {
+    "id": 2,
+    "kode": "PK-SEED-02",
+    "tanggal": "2026-11-21",
+    "pembeli": "B*** H***",
+    "produk": "Kain tenun lokal",
+    "jumlah": 1,
+    "total": 240000,
+    "status": "Diproses"
+  },
+  {
+    "id": 3,
+    "kode": "PK-SEED-03",
+    "tanggal": "2026-11-22",
+    "pembeli": "R*** P***",
+    "produk": "Gelas keramik tangan",
+    "jumlah": 1,
+    "total": 65000,
+    "status": "Dibatalkan"
+  }
+]

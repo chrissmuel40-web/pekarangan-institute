@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "kode": "DN-SEED-01",
+    "tanggal": "2026-11-16",
+    "donatur": "Anonim",
+    "program_id": 1,
+    "jumlah": 250000,
+    "status": "Tersalurkan"
+  },
+  {
+    "id": 2,
+    "kode": "DN-SEED-02",
+    "tanggal": "2026-11-20",
+    "donatur": "D*** L***",
+    "program_id": 2,
+    "jumlah": 100000,
+    "status": "Diproses"
+  },
+  {
+    "id": 3,
+    "kode": "DN-SEED-03",
+    "tanggal": "2026-11-23",
+    "donatur": "A*** S***",
+    "program_id": 3,
+    "jumlah": 500000,
+    "status": "Tertunda"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "tanya": "Apakah belanja termasuk donasi?",
+    "jawab": "Tidak. Belanja adalah transaksi komersial dan dicatat terpisah dari donasi.",
+    "urut": 1
+  },
+  {
+    "id": 2,
+    "tanya": "Bagaimana dana donasi disalurkan?",
+    "jawab": "Dana disalurkan per program dan dilaporkan di halaman transparansi.",
+    "urut": 2
+  },
+  {
+    "id": 3,
+    "tanya": "Bisakah saya berdonasi tanpa nama?",
+    "jawab": "Bisa. Centang pilihan anonim pada formulir donasi.",
+    "urut": 3
+  }
+]
